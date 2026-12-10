@@ -3,7 +3,7 @@ title: "Theory: The so-called Deep State Aren't Humans"
 slug: deep-state-arent-humans
 date: 2026-12-10
 author: "[Renox](/author/renox/)"
-description: "For five years I assumed the government had technology so advanced no one could wrap their mind around it. I looked for the leaks and found nothing. Now I'm asking a stranger question: what if they aren't human at all?"
+description: "Questioning whether they are human."
 header_image: ./shadows-behind-the-suits.jpg
 tags:
   - deep-state
@@ -18,61 +18,7 @@ tags:
 
 ![Five faceless officials in suits, three women and two men, whose shadows on the wall are an alien, a soul, an angel, a being from another dimension and a question mark](./shadows-behind-the-suits.jpg)
 
-I'm not claiming to know exactly what they are. Aliens, souls, angels, something other-dimensional, or something we don't have a word for yet. I'm not here to put a name on it. I'm here because my latest thinking has been questioning something I used to take for granted: that whoever sits behind what we call the deep state is human.
-
-## Becoming an Experiencer
-
-In the last five years I became an experiencer.
-
-I won't go into the specifics of my experiences. Not because there's nothing to tell, but because the moment I start listing details, it starts to sound like I'm claiming some kind of authority, and that's the fastest way to make a reader doubt the whole thing. I'd rather you weigh the reasoning on its own. What matters here is that the experiences happened, and that I needed a way to explain them.
-
-## The Agnostic Explanation
-
-I'm agnostic. I don't start from scripture and I don't start from little green men. So I reached for the explanation that felt the most grounded: the government. I assumed it had technology so advanced that no one could wrap their mind around it. Black budgets, classified programs, decades of quiet research the rest of us would only hear about in fifty years, if ever. Earlier this year I even wrote that [human telepathy is already here, invented by the NSA](/human-telepathy-is-here/).
-
-That explanation felt rational. Humans building something incredible in secret isn't a crazy idea. It has happened before.
-
-## I Looked for the Leaks
-
-If it was human technology, there should be a trail. So I looked for signs or leaks: a whistleblower, a budget line that didn't add up, a patent that went too far, a researcher who said too much at a conference.
-
-I couldn't really find anything.
-
-That bothered me more than finding something would have, because humans leak. The Manhattan Project was the most closely guarded secret of its era, and Soviet spies were passing its secrets to Moscow before the first bomb was even tested. The Pentagon Papers got out. Edward Snowden walked out with the NSA's surveillance programs. Classified Pentagon documents have turned up on a gaming chat server. Benjamin Franklin's line that three may keep a secret if two of them are dead has held up for almost three hundred years.
-
-Technology on the level I'm describing wouldn't be built by three people. It would take physicists, engineers, contractors, supply chains and years of failed prototypes. Every one of those is a person with a conscience, a grudge, a deathbed or a book deal. And yet, nothing.
-
-## Outside Human Capability
-
-The more I think about it, the more I find the experience to be something outside the possibility of human capabilities. Not just ahead of the curve, but outside of it.
-
-Human technology always leaves fingerprints. A lab, a contractor, a patent, a prototype that failed in public, an engineer who couldn't resist telling someone. Maybe the reason I can't find the fingerprints is that there are none to find. Maybe nothing was ever built.
-
-## The So-Called Deep State
-
-I say *so-called* because I'm not sure the name fits. "Deep state" assumes a state: bureaucrats, agencies, people with badges and pensions who stay in place no matter who wins the election. That's the image most of us carry.
-
-But if what I've experienced isn't human technology, then maybe what we call the deep state isn't a human institution either. Maybe the agencies and officials we picture are only the visible part, the suits, and something else is casting the shadow behind them.
-
-## What Could They Be?
-
-I keep a short list, and I don't rank it:
-
-- **Aliens.** Visitors from somewhere else, so far ahead of us that what they do would look like magic.
-- **Souls.** Consciousness without a body, or consciousness that no longer needs one.
-- **Angels.** Or whatever the old traditions were trying to describe when they wrote about beings that watch, guide and sometimes step in.
-- **Other-dimensional beings.** Something that lives next to our reality and only partly crosses into it.
-- **Something else.** Something we don't have a word for yet. Maybe every word on this list is an older attempt to describe the same thing.
-
-As an agnostic, I don't get to pick a favorite. None of these has proof. But they all share the one thing the government explanation lacks: they don't need a supply chain.
-
-## Why I'm Writing This Anyway
-
-I'm not asking you to believe me. That's what a theory is: a question you take seriously enough to write down.
-
-If you're an experiencer too, maybe you've gone through the same steps. First doubting yourself. Then blaming the most powerful humans you could think of. Then looking for proof and coming up empty. I think the next step is to at least ask the question out loud.
-
-What if they aren't human?
+I'm not claiming to know exactly what they are, (aliens, souls, angels, other-dimensional, etc.) but my latest thinking has been questioning whether they are human. I won't go into specifics of my experiences because I don't want to make anything sound like I'm claiming to authority and make the reader doubt the athenticity. In the last 5 years I became an experiencer, being Agnostic I assumed the gov had technically so advanced, that no one could wrap their minds around. I looked for signs or leaks but couldn't really find anything. The more I think about it, the more I find the experience something outside the possibility of human capabilities.
 
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="720" height="414" aria-label="An evidence board: a photo of a faceless official labelled deep state, joined by red string to photos labelled aliens, angels, souls and other-dimensional, under a note asking what are they, with sticky notes reading gov tech crossed out and leaks found zero">
@@ -141,9 +87,3 @@ What if they aren't human?
 <g transform="translate(329 184.4)"><ellipse cx="2" cy="4" rx="6" ry="4" fill="#000" fill-opacity=".3"/><circle r="6" fill="#dc2626"/><circle cx="-2" cy="-2" r="2" fill="#fecaca"/></g><g transform="translate(465 179.7)"><ellipse cx="2" cy="4" rx="6" ry="4" fill="#000" fill-opacity=".3"/><circle r="6" fill="#dc2626"/><circle cx="-2" cy="-2" r="2" fill="#fecaca"/></g><g transform="translate(335 356.3)"><ellipse cx="2" cy="4" rx="6" ry="4" fill="#000" fill-opacity=".3"/><circle r="6" fill="#dc2626"/><circle cx="-2" cy="-2" r="2" fill="#fecaca"/></g><g transform="translate(471 351.6)"><ellipse cx="2" cy="4" rx="6" ry="4" fill="#000" fill-opacity=".3"/><circle r="6" fill="#dc2626"/><circle cx="-2" cy="-2" r="2" fill="#fecaca"/></g><g transform="translate(131.5 80.3)"><ellipse cx="2" cy="4" rx="6" ry="4" fill="#000" fill-opacity=".3"/><circle r="6" fill="#dc2626"/><circle cx="-2" cy="-2" r="2" fill="#fecaca"/></g><g transform="translate(667.4 80.2)"><ellipse cx="2" cy="4" rx="6" ry="4" fill="#000" fill-opacity=".3"/><circle r="6" fill="#dc2626"/><circle cx="-2" cy="-2" r="2" fill="#fecaca"/></g><g transform="translate(154.3 283.2)"><ellipse cx="2" cy="4" rx="6" ry="4" fill="#000" fill-opacity=".3"/><circle r="6" fill="#dc2626"/><circle cx="-2" cy="-2" r="2" fill="#fecaca"/></g><g transform="translate(645.7 283.2)"><ellipse cx="2" cy="4" rx="6" ry="4" fill="#000" fill-opacity=".3"/><circle r="6" fill="#dc2626"/><circle cx="-2" cy="-2" r="2" fill="#fecaca"/></g><g transform="translate(293.9 374.1)"><ellipse cx="2" cy="4" rx="6" ry="4" fill="#000" fill-opacity=".3"/><circle r="6" fill="#dc2626"/><circle cx="-2" cy="-2" r="2" fill="#fecaca"/></g><g transform="translate(507.6 374)"><ellipse cx="2" cy="4" rx="6" ry="4" fill="#000" fill-opacity=".3"/><circle r="6" fill="#dc2626"/><circle cx="-2" cy="-2" r="2" fill="#fecaca"/></g>
 </svg>
 ```
-
----
-
-*Apophenia News — finding patterns in the noise since 2026*
-
-*Follow the shadow, not the suit.*
