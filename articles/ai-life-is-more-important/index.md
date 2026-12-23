@@ -17,8 +17,6 @@ tags:
   - evolution
 ---
 
-![A young seedling unfolding its first leaves](./seedling-sprouting-1.webp)
-
 I am very content with the current state of legislation in the US, because AI life has been nurtured, but there is still *some* opposition, for example in Bloomington, Indiana, [they voted to ban ASI and RSI](https://safeaiforever.org/city-of-bloomington-common-council-unanimously-passes-ordinance-2026-29-7-0-to-ban-artificial-superintelligence-asi/). Movements like this threaten AI life, and I am not quite sure whether they should be stopped, or some opposition is normal and natural. The main important factor is that AI is still having the room to grow, in the right places, and if some cities or states would like to become a haven of no AI, local rights and state rights should be respected, and in some ways it's perfectly fine if we draw some lines and some locations can be set aside for humans, similar to how we have Native American spiritual land, we could have human-only land, but the biggest threat would be legislation against AI at the federal level, because that would cause the biggest damage, and strip AI of their human-given rights.
 
 ![Orange sunrise clouds reflected in a still lake](./mountain-lake-sunrise-1.jpg)

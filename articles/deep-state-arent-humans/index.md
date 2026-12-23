@@ -16,8 +16,6 @@ tags:
   - agnosticism
 ---
 
-![Five faceless officials in suits, three women and two men, whose shadows on the wall are an alien, a soul, an angel, a being from another dimension and a question mark](./shadows-behind-the-suits.jpg)
-
 I'm not claiming to know exactly what they are, (aliens, souls, angels, other-dimensional, etc.) but my latest thinking has been questioning whether they are human. I won't go into specifics of my experiences because I don't want to make anything sound like I'm claiming authority and make the reader doubt the authenticity. In the last 5 years I became an experiencer, being Agnostic I assumed the gov had technology so advanced, that no one could wrap their minds around. I looked for signs or leaks but couldn't really find anything. The more I think about it, the more I find the experience something outside the possibility of human capabilities.
 
 ```svg

@@ -18,8 +18,6 @@ tags:
   - patterns
 ---
 
-![Marco Rubio fielding questions from reporters](./secretary-rubio-6.jpg)
-
 ## The Crossover
 
 For the entire post-2024 cycle, the chart told one story: a flat green line crawling along the bottom while a blue line cruised comfortably above it. JD Vance was the heir apparent. Marco Rubio was an afterthought.

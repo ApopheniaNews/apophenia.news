@@ -17,8 +17,6 @@ tags:
   - consciousness
 ---
 
-![Grey aliens staring back](./alien-7.jpg)
-
 ## "It's Almost Like They Knew What We Were Thinking"
 
 This phrase echoes across decades of encounter reports — from military pilots to school children in rural Zimbabwe. Witnesses don't just see craft. They *feel* something. A presence inside their thoughts. A message that arrives without sound.

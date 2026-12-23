@@ -16,8 +16,6 @@ tags:
   - reddit
 ---
 
-![Lightning striking from a storm cell over open plains](./lightning-storm-5.webp)
-
 ## The Door Just Closes
 
 Lately, on Reddit and other online communities, I have been seeing report after report of people being banned from platforms such as Anthropic's Claude and OpenAI's ChatGPT.

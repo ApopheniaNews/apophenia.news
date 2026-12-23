@@ -16,8 +16,6 @@ tags:
   - future
 ---
 
-![The glowing core of the Milky Way](./milky-way-galaxy-2.jpg)
-
 ## The Question Nobody Is Asking Yet
 
 Do you think one day we will expand our internet across the galaxy and allow alien civilizations to get connected to our internet?

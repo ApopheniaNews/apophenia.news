@@ -14,8 +14,6 @@ tags:
   - aliens
 ---
 
-![NSA headquarters at Fort Meade](./nsa-headquarters.jpg)
-
 ## The Silent Manhattan Project
 
 In 1945, the atomic bomb changed the trajectory of human history. It was loud, destructive, and unmistakable. It redefined global power through the threat of absolute physical annihilation.

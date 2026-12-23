@@ -18,8 +18,6 @@ tags:
   - death
 ---
 
-![Looking up through the branches of a tree into a glowing green canopy](./tree-of-life-4.jpg)
-
 ## The Sequence Nobody Talks About
 
 There is a logical sequence so obvious, so gravitationally inevitable, that it's almost suspicious how rarely it's stated plainly:

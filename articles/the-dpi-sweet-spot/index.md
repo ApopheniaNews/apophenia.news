@@ -16,8 +16,6 @@ tags:
   - gaming
 ---
 
-![Gamer at a glowing keyboard, hand on the mouse](./esports-8.jpg)
-
 The theory started simply: DPI is not just “sensitivity.” DPI is a sampling grid. It decides how much physical hand motion is required before the mouse reports anything at all.
 
 That sounds obvious once said out loud. But it changes the question.

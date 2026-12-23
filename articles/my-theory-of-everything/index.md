@@ -18,8 +18,6 @@ tags:
   - reality
 ---
 
-![A fractal hall receding forever](./fractal-6.webp)
-
 ## The Only Two Questions
 
 Before anything else, it needs to be said plainly: it is *crazy* that anything is real. Strip away every assumption, every habit of thought, and look at the raw fact — there is something. There is consciousness. We are here. That fact should never stop being shocking.

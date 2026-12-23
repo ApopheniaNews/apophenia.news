@@ -16,8 +16,6 @@ tags:
   - self-awareness
 ---
 
-![Brain section glowing in fluorescent color](./brain.jpg)
-
 ## The Loop You Already Know
 
 Imagine you said something to someone, and they responded, and every time you replay that memory back in your brain, you feel satisfaction. So you keep looping the thought, over and over, long after the moment has passed.
