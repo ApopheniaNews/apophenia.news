@@ -4,3 +4,4 @@ articles/the-dpi-sweet-spot/
 articles/rubio-overtakes-vance-kalshi-2028/
 bun.lock
 .suneignore
+.node-version
