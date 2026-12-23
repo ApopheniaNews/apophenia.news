@@ -15,8 +15,6 @@ tags:
   - stocks
 ---
 
-![A grand hall whose ceiling is the Moon, with a staircase of glowing chart candles rising to it and a person on the top one touching the lunar surface](./the-moon-is-the-ceiling.jpg)
-
 There are a lot of similarities between \$ANT and bitcoin, and there may have been a reason that ANT was soaring while bitcoin was dumping recently. Perhaps the money was switching hands. We argue in this article that they both have the potential to reach profound heights.
 
 Recently much of the trust in Bitcoin was critically questioned as news broke that put into doubt whether bitcoin was vulnerable to quantum attacks. As much as you'd like to believe in bitcoin, even since day 1, with the recent news about its design, the trust is greatly weakened. This likely means bitcoin won't rally like it used to. And it goes deeper, even if the system is upgraded, the old dead wallets sit there unprotected. So it's overall a messy situation.
