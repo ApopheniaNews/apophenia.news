@@ -513,7 +513,7 @@ ${nav}
         <p><strong>Contact:</strong> <a href="mailto:${escapeHtml(author.contact)}">${escapeHtml(author.contact)}</a></p>
         ${author.pgp ? `<h2>PGP public key</h2>
         <p class="text-sm text-zinc-500 break-all">Fingerprint: ${escapeHtml(author.pgp.fingerprint)}</p>
-        <pre><code x-ref="key">${escapeHtml(author.pgp.key)}</code></pre>
+        <pre class="max-h-96 overflow-auto" tabindex="0"><code x-ref="key">${escapeHtml(author.pgp.key)}</code></pre>
         <p class="not-prose flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
           <button type="button" class="${toolBtn}" @click="navigator.clipboard.writeText($refs.key.textContent + '\\n').then(() => { copied = true; setTimeout(() => copied = false, 2500) })">
             <i data-lucide="copy" class="h-4 w-4"></i><span aria-live="polite" x-text="copied ? 'Copied!' : 'Copy key'">Copy key</span>
