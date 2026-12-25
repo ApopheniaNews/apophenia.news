@@ -106,6 +106,8 @@ There are dangers too. If alignment is not solved correctly, ASI could escape th
 
 If the US decides to nationalize Anthropic that could complicate things.
 
+Contact with extraterrestrials could damage Anthropic's share price as well.
+
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="720" height="414" role="img" aria-label="A blazing mind of light slipping up and out of two open hands, while the share price line behind it climbs, peaks and crashes to zero">
 <defs>
