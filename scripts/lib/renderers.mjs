@@ -480,7 +480,7 @@ ${nav}
       <p>The <a href="https://store.apophenia.news" target="_blank" rel="noopener">merch store</a> runs on a separate shop platform and the videos are on YouTube. Each has its own privacy policy and is not covered here. Emails sent to apophenia.news, such as article submissions, are kept.</p>
 
       <h2>Your data</h2>
-      <p>Write to <a href="mailto:apophenia@planetrenox.com">apophenia@planetrenox.com</a> to ask what is held about you, or to have it deleted. For the visit log, include your IP address and roughly when you visited: that is all an entry can be looked up by.</p>
+      <p>Write to <a href="mailto:support@planetrenox.com">support@planetrenox.com</a> to ask what is held about you, or to have it deleted. For the visit log, include your IP address and roughly when you visited: that is all an entry can be looked up by.</p>
       <p>The visit count and log rest on legitimate interest in knowing how the site is read and keeping it free of abuse, and the newsletter on your consent. In the EU or the UK you can also complain to your data protection authority.</p>
       <p class="text-sm text-zinc-500">Last updated November 30, 2026.</p>
     </div>
