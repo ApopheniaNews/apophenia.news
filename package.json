@@ -17,7 +17,7 @@
     "alpinejs": "3.17.5",
     "gray-matter": "4.0.3",
     "lucide": "1.80.0",
-    "markdown-it": "15.0.3",
+    "markdown-it": "15.1.0",
     "markdown-it-latex-plus": "0.8.0"
   },
   "devDependencies": {
